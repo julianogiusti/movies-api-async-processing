@@ -1,5 +1,10 @@
 # movies-api-async-processing
 
+![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-green?logo=celery&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
+
 Simple Movies API built with FastAPI and Celery to demonstrate asynchronous processing, retries, idempotency and background workers.
 
 This project was created for study purposes, focusing on backend fundamentals rather than feature completeness.
